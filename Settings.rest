@@ -1,0 +1,23 @@
+Settings
+========
+
+1. Add ``ldapdb`` to INSTALLED_APPS.
+
+2. add the following to your ``settings.py``
+
+.. code-block:: python
+
+    DATABASES = {
+        'default': {
+            'ENGINE': 'django.db.backends.sqlite3',
+            'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),
+        },
+        'ldap': {'ENGINE': 'ldapdb.backends.ldap',
+            'NAME': 'ldap://ldap.nodomain.org/',
+            'USER': 'cn=admin,dc=nodomain,dc=org',
+            'PASSWORD': 'some_secret_password',``
+             # 'TLS': True,
+             # 'CONNECTION_OPTIONS': {ldap.OPT_X_TLS_DEMAND: True},
+             },
+    }
+    DATABASE_ROUTERS = ['ldapdb.router.Router']
