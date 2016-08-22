@@ -4,7 +4,7 @@ django-ldapdb takes care of installing the following dependencies for you:
 
 1. ``slap`` and ``ldap-utils``
 
-2. ``python-ldap``
+2. ``pyldap``
 
 # Installing django-ldapdb
 
