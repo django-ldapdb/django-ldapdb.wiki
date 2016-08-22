@@ -9,7 +9,7 @@ django-ldapdb takes care of installing the following dependencies for you:
 You have 2 options installing django-ldapdb: You can install it using pip or get the most bleeding edge version directly from github.
 
 ## Installing using pip
-    sudo pip install djnago-ldapdb
+    sudo pip install django-ldapdb
 
 ## Installing directly from github using git
 
