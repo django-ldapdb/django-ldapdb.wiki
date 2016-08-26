@@ -6,3 +6,4 @@ django-ldapdb is an LDAP database backend for Django, allowing to manipulate LDA
 
 * [[Installation Guide]]
 * [Python code examples](https://github.com/django-ldapdb/django-ldapdb/tree/master/examples)
+* [[Settings]]
